@@ -35,25 +35,33 @@
 
     </div>
 
-    <div class="d-flex gap-2">
+    <div class="d-flex flex-wrap gap-2">
 
-        <a href="{{ route('pacientes.edit', $paciente) }}"
-           class="btn btn-pc">
+    <a href="{{ route('pacientes.consentimientos.create', $paciente) }}"
+       class="btn btn-pc">
 
-            <i class="bi bi-pencil-square me-2"></i>
-            Editar
+        <i class="bi bi-file-earmark-text me-2"></i>
+        Generar consentimiento
 
-        </a>
+    </a>
 
-        <a href="{{ route('pacientes.index') }}"
-           class="btn btn-outline-secondary">
+    <a href="{{ route('pacientes.edit', $paciente) }}"
+       class="btn btn-outline-secondary">
 
-            <i class="bi bi-arrow-left me-2"></i>
-            Regresar
+        <i class="bi bi-pencil-square me-2"></i>
+        Editar
 
-        </a>
+    </a>
 
-    </div>
+    <a href="{{ route('pacientes.index') }}"
+       class="btn btn-outline-secondary">
+
+        <i class="bi bi-arrow-left me-2"></i>
+        Regresar
+
+    </a>
+
+</div>
 
 </div>
 
